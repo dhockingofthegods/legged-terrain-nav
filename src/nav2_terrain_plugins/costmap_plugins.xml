@@ -1,0 +1,5 @@
+<library path="nav2_terrain_plugins">
+  <class type="nav2_terrain_plugins::TerrainTraversabilityLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>2.5D Elevation &amp; Traversability Costmap2D layer exposing surface normals and elevation.</description>
+  </class>
+</library>

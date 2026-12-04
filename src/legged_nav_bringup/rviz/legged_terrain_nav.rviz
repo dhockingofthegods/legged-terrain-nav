@@ -1,0 +1,66 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Plane Cell Count: 24
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Show Axes: true
+      Show Names: true
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Name: RobotOdometry
+      Keep: 20
+      Topic:
+        Value: /odometry/high_rate
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: TerrainElevationCloud
+      Topic:
+        Value: /terrain/elevation_cloud
+      Size (m): 0.03
+      Color Transformer: RGB8
+    - Class: rviz_default_plugins/Map
+      Enabled: true
+      Name: TerrainOccupancy
+      Topic:
+        Value: /terrain/occupancy
+      Alpha: 0.65
+    - Class: rviz_default_plugins/Map
+      Enabled: false
+      Name: LocalCostmap
+      Topic:
+        Value: /local_costmap/costmap
+      Alpha: 0.45
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: GlobalPath
+      Topic:
+        Value: /plan
+      Color: 25; 255; 0
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: MPPIRollouts
+      Topic:
+        Value: /navigation/mppi_rollouts
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: FootstepMarkers
+      Topic:
+        Value: /navigation/footstep_markers
+  Global Options:
+    Fixed Frame: odom
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose

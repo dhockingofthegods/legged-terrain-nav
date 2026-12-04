@@ -1,0 +1,31 @@
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="4" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="1.5">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            <SafeStopStance/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <SafeStopStance/>
+        </RecoveryNode>
+      </PipelineSequence>
+
+      <!-- Custom Legged Safe Recovery Sequence (NO dangerous Spin on slopes/stairs!) -->
+      <RoundRobin name="LeggedSafeRecoveryActions">
+        <Sequence name="ScanTerrainWithYawSway">
+          <SmallYawSway sway_angle_rad="0.26" yaw_rate="0.30"/>
+          <Wait wait_duration="0.5"/>
+        </Sequence>
+        <Sequence name="StepBackIfFlatBehind">
+          <SlowStepBackOnFlat backup_dist="0.35" backup_speed="0.12" min_traversability="0.45"/>
+          <Wait wait_duration="0.5"/>
+        </Sequence>
+        <SafeStopStance/>
+      </RoundRobin>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

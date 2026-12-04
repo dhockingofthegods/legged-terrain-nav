@@ -1,0 +1,26 @@
+build/
+install/
+log/
+.ccache/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
+MJMODEL.TXT
+bags/
+*.bag
+*.db3
+*.mcap
+benchmarks/results/*.csv
+benchmarks/results/*.png
+sim_mujoco/models/*.png
+
+# Generated MuJoCo benchmark scenes (contain local asset paths; regenerate via sim_mujoco/terrain_generator.py)
+sim_mujoco/models/bench_*.xml
+sim_mujoco/models/g1/*.xml
+sim_mujoco/models/go2/*.xml

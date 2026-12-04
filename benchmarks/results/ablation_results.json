@@ -1,0 +1,68 @@
+{
+  "episodes_per_baseline": 40,
+  "baselines": [
+    {
+      "name": "B1_Standard_2D_Nav2",
+      "success_rate_pct": 0,
+      "fall_rate_pct": 25,
+      "mean_max_roll_deg": 4.67994,
+      "mean_max_pitch_deg": 21.2413,
+      "foothold_violation_pct": 0.265675,
+      "velocity_jerk_rms": 8.9612,
+      "latency_ms": {
+        "m12_p50": 1.18969, "m12_p95": 1.29892, "m12_p99": 1.64657,
+        "m3_global_p50": 25.0149, "m3_global_p95": 29.1974, "m3_global_p99": 34.6516,
+        "m3_mppi_p50": 0, "m3_mppi_p95": 0, "m3_mppi_p99": 0,
+        "m4_footstep_p50": 0, "m4_footstep_p95": 0, "m4_footstep_p99": 0
+      },
+      "per_terrain": {
+        "bench_01_slopes_rough": {"successes": 0, "falls": 0},
+        "bench_02_stairs_platforms": {"successes": 0, "falls": 0},
+        "bench_03_negative_obstacles": {"successes": 0, "falls": 10},
+        "bench_04_dynamic_clutter": {"successes": 0, "falls": 0}
+      }
+    },
+    {
+      "name": "B2_Elevation_NoAniso_NoFootstep",
+      "success_rate_pct": 95,
+      "fall_rate_pct": 0,
+      "mean_max_roll_deg": 2.30978,
+      "mean_max_pitch_deg": 15.2956,
+      "foothold_violation_pct": 3.5497,
+      "velocity_jerk_rms": 2.69186,
+      "latency_ms": {
+        "m12_p50": 3.1915, "m12_p95": 4.51108, "m12_p99": 5.0117,
+        "m3_global_p50": 0.0670835, "m3_global_p95": 2.80705, "m3_global_p99": 5.47427,
+        "m3_mppi_p50": 0.480862, "m3_mppi_p95": 0.630286, "m3_mppi_p99": 0.65421,
+        "m4_footstep_p50": 0, "m4_footstep_p95": 0, "m4_footstep_p99": 0
+      },
+      "per_terrain": {
+        "bench_01_slopes_rough": {"successes": 9, "falls": 0},
+        "bench_02_stairs_platforms": {"successes": 9, "falls": 0},
+        "bench_03_negative_obstacles": {"successes": 10, "falls": 0},
+        "bench_04_dynamic_clutter": {"successes": 10, "falls": 0}
+      }
+    },
+    {
+      "name": "B3_Full_Terrain_Nav",
+      "success_rate_pct": 97.5,
+      "fall_rate_pct": 0,
+      "mean_max_roll_deg": 1.92064,
+      "mean_max_pitch_deg": 15.3227,
+      "foothold_violation_pct": 0.875274,
+      "velocity_jerk_rms": 2.2663,
+      "latency_ms": {
+        "m12_p50": 3.87895, "m12_p95": 5.24912, "m12_p99": 5.91445,
+        "m3_global_p50": 0.0937975, "m3_global_p95": 3.40729, "m3_global_p99": 6.2857,
+        "m3_mppi_p50": 0.48205, "m3_mppi_p95": 0.6364, "m3_mppi_p99": 0.676769,
+        "m4_footstep_p50": 0.005937, "m4_footstep_p95": 0.013061, "m4_footstep_p99": 0.0248974
+      },
+      "per_terrain": {
+        "bench_01_slopes_rough": {"successes": 9, "falls": 0},
+        "bench_02_stairs_platforms": {"successes": 10, "falls": 0},
+        "bench_03_negative_obstacles": {"successes": 10, "falls": 0},
+        "bench_04_dynamic_clutter": {"successes": 10, "falls": 0}
+      }
+    }
+  ]
+}

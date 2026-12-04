@@ -1,0 +1,41 @@
+elevation_mapper_node:
+  ros__parameters:
+    robot_profile: "unitree_go2"
+    map_frame: "odom"
+    map_length_x_m: 10.0
+    map_length_y_m: 10.0
+    resolution_m: 0.05
+    enable_near_field_map: true
+    near_length_x_m: 1.6
+    near_length_y_m: 1.6
+    near_resolution_m: 0.025
+    rgbd_min_range_m: 0.35
+    rgbd_max_range_m: 3.5
+    lidar_min_range_m: 0.6
+    lidar_max_range_m: 14.0
+    # Quadruped front/hind stance feet sit at different elevations on slopes; avoid biasing map Z
+    enable_stance_z_compensation: false
+    enable_visibility_cleanup: true
+    visibility_ray_stride: 2
+    visibility_clear_confirm_rays: 2
+    active_sensor_radius_m: 5.0
+    publish_rate_hz: 20.0
+    traversability:
+      max_slope_deg: 30.0
+      lethal_slope_deg: 38.0
+      max_step_m: 0.25
+      lethal_step_m: 0.35
+      edge_erosion_m: 0.025
+      min_head_clearance_m: 0.55
+
+footstep_feasibility_node:
+  ros__parameters:
+    robot_gait_mode: "quadruped"
+    step_period_sec: 0.28
+    hip_half_width_m: 0.14
+    hip_half_length_m: 0.193
+    snap_radius_m: 0.12
+    min_interfoot_dist_m: 0.14
+    min_foothold_score: 0.20
+    enable_cbf_qp: true
+    filter_rate_hz: 30.0

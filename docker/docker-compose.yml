@@ -1,0 +1,19 @@
+services:
+  legged-terrain-nav:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: legged-terrain-nav:humble
+    network_mode: host
+    environment:
+      - DISPLAY=${DISPLAY:-}
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=all
+      - MUJOCO_GL=egl
+    volumes:
+      - ..:/ws
+      - ${UNITREE_MUJOCO_DIR:-../unitree_mujoco}:/opt/unitree_mujoco:ro
+      - ${LEGGED_LIO_SLAM_DIR:-../legged-lio-slam}:/opt/legged-lio-slam:ro
+    working_dir: /ws
+    stdin_open: true
+    tty: true

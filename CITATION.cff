@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using these metadata."
+title: "legged-terrain-nav: Terrain-Aware Navigation, 2.5D Elevation Mapping & Footstep-Feasible Trajectory Generation"
+type: software
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/dhockingofthegods/legged-terrain-nav"
+url: "https://github.com/dhockingofthegods/legged-terrain-nav"
+authors:
+  - family-names: Nguyen
+    given-names: Dac Hoc
+    email: nguyendachoc1102@gmail.com
+    alias: dhockingofthegods
+keywords:
+  - legged-robots
+  - humanoid
+  - navigation
+  - nav2
+  - elevation-mapping
+  - mujoco
+  - ros2

@@ -1,0 +1,8 @@
+<library path="nav2_terrain_plugins">
+  <class type="nav2_terrain_plugins::TerrainHybridAStarPlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>SE(2) Hybrid A* Global Planner with anisotropic slope-roll heading alignment for legged robots.</description>
+  </class>
+  <class type="nav2_terrain_plugins::LeggedMPPIController" base_class_type="nav2_core::Controller">
+    <description>Legged MPPI Local Controller with asymmetric ellipsoid limits, jerk penalty, and terrain critics.</description>
+  </class>
+</library>

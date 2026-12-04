@@ -1,0 +1,114 @@
+{
+  "episodes_total": 5,
+  "episodes_succeeded": 5,
+  "episodes_fell": 0,
+  "success_rate_pct": 100.0,
+  "fall_rate_pct": 0.0,
+  "episodes": [
+    {
+      "name": "G1_Flat_Forward",
+      "robot": "g1",
+      "scene": "bench_00_flat",
+      "goal": [
+        2.2,
+        0.4,
+        0.0
+      ],
+      "succeeded": true,
+      "fell": false,
+      "elapsed_sec": 4.86,
+      "final_pos": [
+        2.05,
+        0.24,
+        0.775
+      ],
+      "min_z_m": 0.761,
+      "max_tilt_deg": 4.6,
+      "recoveries": 0
+    },
+    {
+      "name": "G1_Flat_Diagonal",
+      "robot": "g1",
+      "scene": "bench_00_flat",
+      "goal": [
+        2.0,
+        -0.6,
+        -0.2
+      ],
+      "succeeded": true,
+      "fell": false,
+      "elapsed_sec": 4.11,
+      "final_pos": [
+        1.84,
+        -0.46,
+        0.773
+      ],
+      "min_z_m": 0.761,
+      "max_tilt_deg": 4.6,
+      "recoveries": 0
+    },
+    {
+      "name": "Go2_Slopes_12deg_Cobbles",
+      "robot": "go2",
+      "scene": "bench_01_slopes_rough",
+      "goal": [
+        2.2,
+        0.0,
+        0.0
+      ],
+      "succeeded": true,
+      "fell": false,
+      "elapsed_sec": 8.16,
+      "final_pos": [
+        1.94,
+        0.07,
+        0.521
+      ],
+      "min_z_m": 0.347,
+      "max_tilt_deg": 17.5,
+      "recoveries": 0
+    },
+    {
+      "name": "Go2_Negative_Trench_045m",
+      "robot": "go2",
+      "scene": "bench_03_negative_obstacles",
+      "goal": [
+        2.8,
+        0.0,
+        0.0
+      ],
+      "succeeded": true,
+      "fell": false,
+      "elapsed_sec": 16.96,
+      "final_pos": [
+        2.7,
+        0.26,
+        0.372
+      ],
+      "min_z_m": 0.345,
+      "max_tilt_deg": 9.2,
+      "recoveries": 0
+    },
+    {
+      "name": "Go2_Dynamic_Clutter_Slope",
+      "robot": "go2",
+      "scene": "bench_04_dynamic_clutter",
+      "goal": [
+        2.6,
+        0.0,
+        0.0
+      ],
+      "succeeded": true,
+      "fell": false,
+      "elapsed_sec": 15.21,
+      "final_pos": [
+        2.35,
+        0.07,
+        0.517
+      ],
+      "min_z_m": 0.347,
+      "max_tilt_deg": 13.0,
+      "recoveries": 0
+    }
+  ]
+}
